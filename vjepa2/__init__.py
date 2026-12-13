@@ -1,0 +1,25 @@
+"""Packaged V-JEPA 2 and V-JEPA 2.1 backbones."""
+
+from vjepa2.hub.backbones import (
+    vjepa2_1_vit_base_384,
+    vjepa2_1_vit_giant_384,
+    vjepa2_1_vit_gigantic_384,
+    vjepa2_1_vit_large_384,
+    vjepa2_ac_vit_giant,
+    vjepa2_vit_giant,
+    vjepa2_vit_giant_384,
+    vjepa2_vit_huge,
+    vjepa2_vit_large,
+)
+
+__all__ = [
+    "vjepa2_1_vit_base_384",
+    "vjepa2_1_vit_giant_384",
+    "vjepa2_1_vit_gigantic_384",
+    "vjepa2_1_vit_large_384",
+    "vjepa2_ac_vit_giant",
+    "vjepa2_vit_giant",
+    "vjepa2_vit_giant_384",
+    "vjepa2_vit_huge",
+    "vjepa2_vit_large",
+]
